@@ -1,75 +1,38 @@
 Privacy Policy
+Effective Date: May 13, 2026
 
-Last Updated: February 25, 2026
+Calculator Woman ("we," "us," or "our") operates the Calculator Woman mobile application (the "Service"). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.
 
-Introduction
+1. Information Collection and Use
+We do not require any user account or registration to use the Service. We do not collect any personal information that can directly identify you (such as your name, email address, or phone number).
 
-This Privacy Policy describes how Calculator Woman Custom Color ("we," "our," or "us") handles information when you use our mobile application ("App"). We are committed to protecting your privacy and being transparent about our practices.
+Data Stored Locally
+The Service allows you to take notes and view calculation history. This data is stored locally on your device only. We do not have access to your notes, history, or any other content you create within the app.
 
-Information We Collect
+2. Third-Party Service Providers (Advertising)
+We use third-party Service Providers to show advertisements to you to help support and maintain our Service.
 
-Our App is designed with privacy in mind. We collect minimal information:
+Google AdMob
+We use Google AdMob to deliver advertisements. Google AdMob may use device identifiers (such as the Apple IDFA or Android Advertising ID) to serve personalized ads based on your interests.
 
-Data Stored Locally on Your Device
+For more information on how Google uses your data, please visit: How Google uses information from sites or apps that use our services.
 
-    Calculator history and results
-    Notepad text
-    App settings and color preferences
-    Subscription status
-    Onboarding completion status
+App Tracking Transparency (iOS Users)
+On iOS devices, we request your permission to track your activity across other companies' apps and websites for advertising purposes. If you decline this request, Google AdMob will still show ads, but they will not be personalized to your interests.
 
-This data is stored locally on your device using local storage and is never transmitted to our servers. If you delete the App, this data is permanently removed.
+3. Data Retention
+Because we do not collect personal data, we do not retain any of your data on our servers. Any data you create (notes, history) remains on your device until you delete the app or clear the app's cache.
 
-Subscription Information
+4. Children's Privacy
+Our Service does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from anyone under the age of 13.
 
-If you purchase a Pro subscription (monthly, yearly, or lifetime), the transaction is processed by Apple through the App Store. We use RevenueCat as our subscription management platform. RevenueCat may collect:
+5. Security of Data
+The security of your data is important to us. While we do not store your data on our servers, we encourage you to use the built-in security features of your mobile device (such as passcodes or biometric locks) to protect the data stored locally within the app.
 
-    An anonymous user identifier
-    Purchase history and subscription status
-    Device type and operating system version
+6. Changes to This Privacy Policy
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Effective Date" at the top.
 
-We do not collect your name, email address, payment details, or any other personally identifiable information through this process. All payment information is handled directly by Apple and is subject to Apple's privacy policy.
+7. Contact Us
+If you have any questions about this Privacy Policy, please contact us:
 
-Information We Do Not Collect
-
-    Personal identification information (name, email, phone number, address)
-    Location data
-    Contacts or address book data
-    Photos, camera, or microphone data
-    Browsing history
-    Analytics or usage tracking data
-    Advertising identifiers
-
-Third-Party Services
-
-Apple App Store
-Purchases are processed through Apple's App Store. Apple's privacy practices are governed by their own privacy policy, available at https://www.apple.com/privacy/
-
-RevenueCat
-We use RevenueCat to manage subscriptions. RevenueCat's privacy policy is available at https://www.revenuecat.com/privacy/
-
-Data Sharing
-
-We do not sell, trade, or share your personal information with third parties. The only data shared externally is the anonymous subscription information processed by RevenueCat and Apple as described above.
-
-Data Security
-
-All app data is stored locally on your device and protected by your device's built-in security features. We do not maintain external servers that store your personal data.
-
-Children's Privacy
-
-Our App does not knowingly collect information from children under the age of 13. The App is a general-purpose calculator and does not target children.
-
-Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time. Any changes will be reflected by updating the "Last Updated" date at the top of this policy. We encourage you to review this policy periodically.
-
-Your Rights
-
-Since all data is stored locally on your device, you have full control over it. You can delete all app data at any time by uninstalling the App.
-
-Contact Us
-
-If you have any questions about this Privacy Policy, please contact us at:
-
-childishcolors@gmail.com
+By Email: childishcolors@gmail.com
